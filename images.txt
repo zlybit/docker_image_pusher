@@ -1,4 +1,2 @@
-nginx:1.31.6
---platform=linux/arm64 nginx:1.31.6
 nginx:1.30.8
 --platform=linux/arm64 nginx:1.30.8
